@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>hi — animations &amp; stuff</title>
+<meta name="description" content="hi — animations & stuff. Music visuals: REVENGE (jmoe) and no more rainy days (jmoe ft. lifa).">
+<meta property="og:title" content="hi — animations & stuff">
+<meta property="og:description" content="Music visuals: REVENGE and no more rainy days.">
+<meta property="og:image" content="assets/no-more-rainy-days-cover.png">
+<link rel="icon" href="assets/no-more-rainy-days-cover.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="scene" id="scene">
+  <div class="layer" aria-hidden="true">
+    <div style="position:absolute;left:86%;top:3%;width:1500px;height:1500px;margin:-750px 0 0 -750px;opacity:.6"><div class="rays" style="width:100%;height:100%"></div></div>
+    <div class="sun" style="position:absolute;left:86%;top:3%;width:560px;height:560px;margin:-280px 0 0 -280px;border-radius:50%;background:radial-gradient(circle,#fff 0 5%,rgba(255,255,245,.85) 9%,rgba(255,255,240,.35) 22%,rgba(255,255,255,.08) 45%,rgba(255,255,255,0) 66%)"></div>
+    <div class="clouds" style="position:absolute;left:-4%;right:-4%;top:0;bottom:0"></div>
+    <span class="rb" style="left:3%;width:46px;height:46px;--d:19s;--dl:-4s"></span>
+    <span class="rb" style="left:9%;width:22px;height:22px;--d:14s;--dl:-9s"></span>
+    <span class="rb" style="left:15%;width:34px;height:34px;--d:23s;--dl:-15s"></span>
+    <span class="rb" style="left:88%;width:40px;height:40px;--d:21s;--dl:-2s"></span>
+    <span class="rb" style="left:94%;width:18px;height:18px;--d:15s;--dl:-11s"></span>
+    <span class="rb" style="left:97%;width:28px;height:28px;--d:18s;--dl:-7s"></span>
+  </div>
+  <div class="layer" aria-hidden="true" style="z-index:6">
+    <span class="rb" style="left:22%;width:26px;height:26px;opacity:.8;--d:26s;--dl:-6s"></span>
+    <span class="rb" style="left:58%;width:16px;height:16px;opacity:.8;--d:22s;--dl:-17s"></span>
+    <span class="rb" style="left:76%;width:32px;height:32px;opacity:.75;--d:29s;--dl:-12s"></span>
+  </div>
+  <div class="fx" id="fx" aria-hidden="true"></div>
+
+  <!-- title screen -->
+  <section class="title" id="title" aria-label="Title screen">
+    <div class="orb-logo" aria-hidden="true"><svg width="44" height="44" viewBox="0 0 24 24"><path d="M8 4.5l13 7.5-13 7.5z" fill="#fff"/></svg></div>
+    <h1 class="ttl">hi</h1>
+    <span class="tag">animations &amp; stuff</span>
+    <button class="enter" id="enter">Enter<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    <span class="teaser">new · no more rainy days — emoticons for jmoe ft. lifa</span>
+  </section>
+
+  <!-- the site window -->
+  <div class="win" id="site" hidden>
+    <span class="drop" aria-hidden="true" style="right:34px;top:92px;width:22px;height:22px"></span>
+    <span class="drop" aria-hidden="true" style="right:72px;top:132px;width:10px;height:10px;animation-delay:-1.6s"></span>
+    <span class="drop" aria-hidden="true" style="right:24px;top:172px;width:14px;height:14px;animation-delay:-3s"></span>
+
+    <nav class="side" aria-label="Main">
+      <a href="#stuff" class="brand"><i><svg width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z" fill="#fff"/></svg></i>hi</a>
+      <a href="#search" class="nav ease" data-view="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>Search</a>
+      <a href="#stuff" class="nav ease" data-view="stuff"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5l5 2.5-5 2.5z" fill="currentColor"/></svg>stuff</a>
+      <a href="#library" class="nav ease" data-view="library"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V6l11-2v12"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg>Library</a>
+    </nav>
+
+    <main>
+      <div class="top">
+        <button class="ib ease" id="back" aria-label="Back" style="width:30px;height:30px"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button class="ib ease" id="fwd" aria-label="Forward" style="width:30px;height:30px"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+        <div class="search">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#4a5d78" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+          <label for="q" class="sr">Search stuff and library</label>
+          <input id="q" type="search" placeholder="Search stuff and library" autocomplete="off">
+        </div>
+        <div style="flex:1 1 0"></div>
+        <span class="avatar" aria-hidden="true"></span>
+      </div>
+
+      <!-- stuff: the player -->
+      <div class="view" id="v-stuff">
+        <section class="hero">
+          <video id="vid" controls playsinline preload="metadata"></video>
+          <div class="meta">
+            <span class="kicker" id="aKicker"></span>
+            <h1 id="aTitle"></h1>
+            <span class="who" id="aArtist"></span>
+            <span class="small" id="aMeta"></span>
+          </div>
+        </section>
+        <div class="actions">
+          <button class="pill play ease playbtn" style="height:44px;padding:0 22px 0 18px;font-size:15px"><span class="pi"></span><span class="pl">Play</span></button>
+          <button class="ib ease fullbtn" aria-label="Full screen" style="width:40px;height:40px"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+          <a class="ib ease" id="dl" download style="width:40px;height:40px"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg></a>
+        </div>
+        <div class="list">
+          <div class="lhead"><span>#</span><span>Title</span><span>Type</span><span style="text-align:right">Length</span></div>
+          <div id="stuffRows"></div>
+        </div>
+      </div>
+
+      <!-- library -->
+      <div class="view" id="v-library" hidden>
+        <section class="hero">
+          <img class="cover" id="sCover" alt="">
+          <div class="meta">
+            <span class="kicker" id="sKicker"></span>
+            <h1 id="sTitle"></h1>
+            <span class="who" id="sArtist"></span>
+            <span class="small" id="sMeta"></span>
+          </div>
+        </section>
+        <div class="actions">
+          <button class="pill play ease" id="watch" style="height:44px;padding:0 22px 0 18px;font-size:15px"><svg width="16" height="16" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M7 4.5l13 7.5-13 7.5z"/></svg>Watch the animation</button>
+        </div>
+        <div class="list">
+          <div class="lhead"><span>#</span><span>Title</span><span>Type</span><span style="text-align:right">Length</span></div>
+          <div id="libRows"></div>
+        </div>
+      </div>
+
+      <!-- search -->
+      <div class="view" id="v-search" hidden>
+        <section style="display:flex;flex-direction:column;gap:6px">
+          <span class="kicker">Search</span>
+          <h1 id="searchTitle" style="font-size:clamp(34px,4.4vw,52px)">Everything</h1>
+          <span class="small" id="searchNote">Type above to search stuff and Library</span>
+        </section>
+        <div class="list">
+          <div class="lhead"><span>#</span><span>Title</span><span>Type</span><span style="text-align:right">Length</span></div>
+          <div id="searchRows"></div>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="now">
+        <img id="fThumb" alt="">
+        <div style="min-width:0"><b id="fTitle"></b><span id="fSub"></span></div>
+      </div>
+      <div class="ctrl">
+        <div class="btns">
+          <button class="ib ease flat" id="b10" aria-label="Back 10 seconds" style="width:32px;height:32px"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5" y="5" width="2.6" height="14" rx="1"/><path d="M20 5.5L9 12l11 6.5z"/></svg></button>
+          <button class="ib ease playbtn" style="width:40px;height:40px"><span class="pi"></span></button>
+          <button class="ib ease flat" id="f10" aria-label="Forward 10 seconds" style="width:32px;height:32px"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="16.4" y="5" width="2.6" height="14" rx="1"/><path d="M4 5.5L15 12 4 18.5z"/></svg></button>
+        </div>
+        <div class="seek">
+          <span id="cur">0:00</span>
+          <input class="rng" id="seek" type="range" min="0" max="100" step="0.1" value="0" aria-label="Seek" style="flex:1;min-width:0;--p:0%">
+          <span id="dur">0:00</span>
+        </div>
+      </div>
+      <div class="vol">
+        <button class="ib ease flat" id="mute" aria-label="Mute" style="width:30px;height:30px"></button>
+        <input class="rng" id="volume" type="range" min="0" max="1" step="0.01" value="0.8" aria-label="Volume" style="width:96px;--p:80%">
+        <button class="ib ease flat fullbtn" aria-label="Full screen" style="width:30px;height:30px"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+      </div>
+    </footer>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

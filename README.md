@@ -23,4 +23,5 @@ A static website (plain HTML, CSS and JavaScript) for my animations.
 
 - `#stuff/rev` opens REVENGE
 - `#stuff/rain` opens no more rainy days
+- `#stuff/wii` opens Wii sports (rkky)
 - `#library/rain` opens the song page

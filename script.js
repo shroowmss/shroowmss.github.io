@@ -13,17 +13,25 @@
       n: '02', title: 'no more rainy days', artist: 'jmoe ft. lifa — no more rainy days', meta: 'Emoticon animation · 2026 · 1:18',
       src: 'assets/no-more-rainy-days.mp4', poster: 'assets/no-more-rainy-days-cover.png', thumb: 'assets/no-more-rainy-days-cover.gif',
       dl: 'no more rainy days - jmoe ft lifa.mp4', foot: 'jmoe ft. lifa · emoticons'
+    },
+    wii: {
+      n: '03', title: 'Wii sports', artist: 'rkky — Wii sports', meta: '3D bowling + disco animation · 2026 · 1:18',
+      src: 'assets/wii-sports-rkky.mp4', poster: 'assets/wii-sports-rkky-poster.jpg', thumb: 'assets/wii-sports-rkky-cover.jpg',
+      dl: 'Wii sports - rkky.mp4', foot: 'rkky · bowling night'
     }
   };
   var SONGS = {
     rev: { n: '01', title: 'revenge', artist: 'jmoe', meta: 'Song · 1:30 · animated as REVENGE', cover: 'assets/revenge-poster.jpg', anim: 'rev' },
-    rain: { n: '02', title: 'no more rainy days', artist: 'jmoe ft. lifa', meta: 'Song · 1:18 · animated with emoticons', cover: 'assets/no-more-rainy-days-cover.gif', anim: 'rain' }
+    rain: { n: '02', title: 'no more rainy days', artist: 'jmoe ft. lifa', meta: 'Song · 1:18 · animated with emoticons', cover: 'assets/no-more-rainy-days-cover.gif', anim: 'rain' },
+    wii: { n: '03', title: 'Wii sports', artist: 'rkky', meta: 'Song · 1:20 · animated as a bowling night', cover: 'assets/wii-sports-rkky-cover.jpg', anim: 'wii' }
   };
   var ITEMS = [
     { id: 'rev', title: 'REVENGE', sub: 'crack visual · jmoe', tag: 'Animation', len: '1:34', kind: 'anim' },
     { id: 'rain', title: 'no more rainy days', sub: 'emoticons · jmoe ft. lifa', tag: 'Animation', len: '1:18', kind: 'anim' },
+    { id: 'wii', title: 'Wii sports', sub: '3D bowling + disco · rkky', tag: 'Animation', len: '1:18', kind: 'anim' },
     { id: 'rev', title: 'revenge', sub: 'jmoe', tag: 'Song', len: '1:30', kind: 'song' },
-    { id: 'rain', title: 'no more rainy days', sub: 'jmoe ft. lifa', tag: 'Song', len: '1:18', kind: 'song' }
+    { id: 'rain', title: 'no more rainy days', sub: 'jmoe ft. lifa', tag: 'Song', len: '1:18', kind: 'song' },
+    { id: 'wii', title: 'Wii sports', sub: 'rkky', tag: 'Song', len: '1:20', kind: 'song' }
   ];
 
   var ICON_PLAY = '<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5l13 7.5-13 7.5z"/></svg>';
@@ -34,7 +42,7 @@
   var $ = function (id) { return document.getElementById(id); };
   var vid = $('vid');
   var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)');
-  var st = { view: 'stuff', cur: 'rain', song: 'rain', q: '', vol: 0.8, muted: false };
+  var st = { view: 'stuff', cur: 'wii', song: 'wii', q: '', vol: 0.8, muted: false };
 
   try {
     var saved = JSON.parse(localStorage.getItem('hi-vol') || 'null');

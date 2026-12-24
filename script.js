@@ -20,7 +20,7 @@
       dl: 'Wii sports - rkky.mp4', foot: 'rkky · bowling night'
     },
     aimh: {
-      n: '04', title: 'All In My Hands', artist: 'idkcap — All In My Hands', meta: 'Animated album cover flythrough · 2026 · 0:48',
+      n: '04', title: 'All In My Hands', artist: 'idkcap — All In My Hands', meta: 'Animated album cover flythrough · set to DC4L [500xoe] · 2026 · 2:02',
       src: 'assets/all-in-my-hands-idkcap.mp4', poster: 'assets/all-in-my-hands-idkcap-poster.jpg', thumb: 'assets/all-in-my-hands-idkcap-cover.jpg',
       dl: 'All In My Hands - idkcap.mp4', foot: 'idkcap · all in my hands'
     }
@@ -35,7 +35,7 @@
     { id: 'rev', title: 'REVENGE', sub: 'crack visual · jmoe', tag: 'Animation', len: '1:34', kind: 'anim' },
     { id: 'rain', title: 'no more rainy days', sub: 'emoticons · jmoe ft. lifa', tag: 'Animation', len: '1:18', kind: 'anim' },
     { id: 'wii', title: 'Wii sports', sub: '3D bowling + disco · rkky', tag: 'Animation', len: '1:18', kind: 'anim' },
-    { id: 'aimh', title: 'All In My Hands', sub: 'album cover flythrough · idkcap', tag: 'Animation', len: '0:48', kind: 'anim' },
+    { id: 'aimh', title: 'All In My Hands', sub: 'album cover flythrough · idkcap · DC4L', tag: 'Animation', len: '2:02', kind: 'anim' },
     { id: 'rev', title: 'revenge', sub: 'jmoe', tag: 'Song', len: '1:30', kind: 'song' },
     { id: 'rain', title: 'no more rainy days', sub: 'jmoe ft. lifa', tag: 'Song', len: '1:18', kind: 'song' },
     { id: 'wii', title: 'Wii sports', sub: 'rkky', tag: 'Song', len: '1:20', kind: 'song' },

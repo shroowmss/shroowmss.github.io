@@ -22,6 +22,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .scene{position:relative;height:clamp(300px,96vw,76vh);height:clamp(300px,96vw,76svh);overflow:hidden;touch-action:pan-y;user-select:none;-webkit-user-select:none}
 .scene img,.scene canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%;display:block}
 .flip .scene img{filter:invert(1)}
+.scene::after{content:"";position:absolute;inset:auto 0 0;height:26%;background:linear-gradient(transparent,var(--k) 96%);pointer-events:none}.scene.gl::after{display:none}
 .scene canvas{opacity:0}.scene.gl canvas{opacity:1}.scene.gl img{visibility:hidden}
 #sun{position:absolute;border-radius:50%;transform:translate(-50%,-50%);z-index:2}
 #sun::after{content:"";position:absolute;inset:-4%;border-radius:50%;border:2px solid #fff;opacity:0;animation:call 4s ease-out infinite}

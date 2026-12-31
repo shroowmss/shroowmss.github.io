@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Monii Sliimane</title>
+<meta name="description" content="Music and links from Monii Sliimane. BlackWhite Lifestyle.">
+<meta property="og:type" content="website"><meta property="og:title" content="Monii Sliimane"><meta property="og:description" content="Music and links. BlackWhite Lifestyle.">
+<meta property="og:url" content="https://shroowmss.github.io/monii/"><meta property="og:image" content="https://shroowmss.github.io/monii/preview.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#000000">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Prompt:wght@500;900&display=swap">
+<style>
+:root{--k:#000;--w:#fff;--dim:#a6a6a6}
+:root.flip{--k:#fff;--w:#000;--dim:#555}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--k);color:var(--w);color-scheme:only light;font:500 16px/1.5 Prompt,"Arial Black",Arial,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+:focus-visible{outline:3px solid var(--w);outline-offset:3px;box-shadow:0 0 0 3px var(--k)}
+::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}
+::view-transition-new(root){animation:open 1.15s cubic-bezier(.6,0,.15,1) both}
+@keyframes open{from{clip-path:circle(var(--r0) at var(--ex) var(--ey))}to{clip-path:circle(150vmax at var(--ex) var(--ey))}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after,::view-transition-new(root){animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.scene{position:relative;height:clamp(300px,96vw,76vh);height:clamp(300px,96vw,76svh);overflow:hidden;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.scene img,.scene canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%;display:block}
+.flip .scene img{filter:invert(1)}
+.scene canvas{opacity:0}.scene.gl canvas{opacity:1}.scene.gl img{visibility:hidden}
+#sun{position:absolute;border-radius:50%;transform:translate(-50%,-50%);z-index:2}
+#sun::after{content:"";position:absolute;inset:-4%;border-radius:50%;border:2px solid #fff;opacity:0;animation:call 4s ease-out infinite}
+.flip #sun::after{border-color:#000}
+@keyframes call{0%{transform:scale(1);opacity:.9}45%,100%{transform:scale(1.45);opacity:0}}
+.who{position:relative;z-index:3;padding:0 max(16px,5vw);margin-top:-26px;text-align:center}
+.who svg{height:clamp(44px,9vw,64px);width:auto;fill:var(--w);display:block;margin:0 auto 10px}
+h1{margin:0;font-weight:900;font-size:clamp(34px,10.4vw,76px);line-height:.95;letter-spacing:-.02em;text-transform:uppercase}
+.who p{margin:10px 0 0;color:var(--dim)}
+</style>
+<header class="scene" id="scene"><img id="pic" alt="A black stone hand forming a B and a white marble hand forming a W, either side of an eclipse over still water"><canvas id="gl" aria-hidden="true"></canvas><button id="sun" aria-label="Flip to the other side" aria-pressed="false"></button></header>
+<div class="who"><svg id="logo" viewBox="186 434 969 415" role="img" aria-label="BW, BlackWhite Lifestyle"></svg><h1>Monii Sliimane</h1><p id="hint">Touch the eclipse</p></div>
+<style>
+nav{max-width:860px;margin:28px auto 0;border-block:2px solid var(--w)}
+.bar{position:relative;display:block;height:clamp(68px,17vw,92px);overflow:hidden;color:inherit;text-decoration:none;border-top:2px solid var(--w)}
+.bar:first-child{border-top:0}
+.face{position:absolute;inset:0;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 max(16px,4vw);background:var(--k);color:var(--w)}
+.face b{font-weight:900;font-size:clamp(23px,6.6vw,40px);line-height:1;letter-spacing:-.02em;text-transform:uppercase;white-space:nowrap}
+.face span{font-size:14px;text-align:end;overflow-wrap:anywhere}
+.face+.face{background:var(--w);color:var(--k);clip-path:inset(0 0 0 var(--x,50%))}
+a.bar:focus-visible{outline-offset:-6px;z-index:2}
+footer{padding:34px 16px max(40px,env(safe-area-inset-bottom));text-align:center;color:var(--dim);font-size:14px}
+footer svg{width:60px;height:60px;display:block;margin:0 auto 12px;fill:var(--w);animation:turn 24s linear infinite}
+footer strong{display:block;color:var(--w);font-weight:900;font-size:20px}
+@keyframes turn{to{transform:rotate(360deg)}}
+</style>
+<nav id="links" aria-label="Links"></nav>
+<footer><svg viewBox="-52 -52 104 104" aria-hidden="true"><circle r="49" fill="none" style="fill:none;stroke:var(--w);stroke-width:3"/><path d="M0-49a49 49 0 0 0 0 98a24.5 24.5 0 0 0 0-49a24.5 24.5 0 0 1 0-49z"/><circle cy="-24.5" r="7"/><circle cy="24.5" r="7" style="fill:var(--k)"/></svg><strong>63</strong>BlackWhite Lifestyle</footer>
+<script src="scene.js"></script>
+<script>{
+/* ---------- LINKS: put each address between the quotes. A row with no address shows "Soon". ---------- */
+const LINKS=[
+  ['Spotify','Listen','https://open.spotify.com/artist/35cXzoM9uyxR79vZjsF1e8'],
+  ['Apple Music','Listen','https://music.apple.com/us/artist/monii-sliimane/6799974865'],
+  ['SoundCloud','Listen','https://soundcloud.com/moniisliim'],
+  ['Instagram','@moniisliimane','https://www.instagram.com/moniisliimane/'],
+  ['BlackWhite','The collective','https://www.instagram.com/blackwhiteliifestyle003/']
+];
+const $=i=>document.getElementById(i),root=document.documentElement,calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const LOGO={"box": "M186 434H666V849H186ZM243 479L478 479L486 479L494 480L501 480L508 481L515 482L522 484L529 486L536 487L542 490L548 492L554 495L559 497L564 500L569 504L574 507L578 510L582 514L586 518L590 522L593 526L595 530L598 535L600 539L601 544L602 548L603 553L603 558L603 562L603 567L602 571L602 575L601 579L600 583L599 586L598 590L596 593L595 596L593 599L591 602L589 605L587 608L584 610L582 613L579 615L577 617L574 619L571 621L568 623L565 625L561 627L558 628L554 629L550 631L546 632L551 634L555 635L559 637L563 639L567 641L571 643L575 645L578 648L582 650L585 653L588 656L591 659L593 662L596 665L598 668L600 671L602 675L604 678L606 682L607 686L608 690L609 694L610 698L611 702L612 706L612 711L612 716L612 721L611 727L610 732L609 737L607 742L604 747L602 752L599 757L596 761L592 766L588 770L584 774L579 778L574 781L569 785L564 788L558 791L552 793L546 796L540 798L533 800L526 802L519 803L512 804L505 805L498 805L490 806L243 806ZM364 555L454 555L456 555L457 555L459 555L460 556L462 556L463 557L464 557L465 558L467 558L468 559L469 560L470 561L471 562L472 563L473 564L474 565L475 566L476 567L476 569L477 570L477 571L478 572L478 574L479 575L479 577L479 578L479 580L479 581L479 583L479 584L478 586L478 587L477 588L477 590L476 591L476 592L475 593L474 595L473 596L472 597L471 598L470 599L469 600L468 600L467 601L465 602L464 602L463 603L462 603L460 604L459 604L457 604L456 604L454 604L364 604ZM364 674L462 674L464 674L465 674L467 674L468 675L470 675L471 676L473 676L474 677L475 678L476 678L478 679L479 680L480 681L481 682L482 683L483 684L484 686L484 687L485 688L486 689L486 691L487 692L487 694L488 695L488 697L488 698L488 700L488 701L488 703L488 704L487 706L487 707L486 709L486 710L485 711L484 713L484 714L483 715L482 716L481 717L480 718L479 719L478 720L476 721L475 722L474 723L473 723L471 724L470 724L468 725L467 725L465 725L464 725L462 726L364 726Z", "w": "M690 488L804 488L837 634L877 488L968 488L1007 634L1036 488L1155 488L1078 808L963 808L923 671L880 808L764 808Z"};
+$('logo').innerHTML=`<path fill-rule="evenodd" d="${LOGO.box}"/><path d="${LOGO.w}"/>`;
+$('pic').src=window.SCENE||'';
+/* bars: two faces, one black, one white, split along a moving S */
+const bars=LINKS.map(([n,h,u])=>{const e=document.createElement(u?'a':'div');e.className='bar';if(u){e.href=u;e.target='_blank';e.rel='noopener'}
+  for(const hid of[0,1]){const f=document.createElement('div'),b=document.createElement('b'),s=document.createElement('span');f.className='face';b.textContent=n;s.textContent=u?h:'Soon';f.append(b,s);if(hid)f.setAttribute('aria-hidden','true');e.append(f)}
+  $('links').append(e);return{e,x:50,hot:0}});
+let px=null,py=0;const nav=$('links');
+const aim=e=>{const r=nav.getBoundingClientRect();px=(e.clientX-r.left)/r.width*100;py=e.clientY};
+nav.addEventListener('pointermove',aim);nav.addEventListener('pointerdown',aim);nav.addEventListener('pointerleave',()=>px=null);nav.addEventListener('pointercancel',()=>px=null);
+bars.forEach(b=>{const on=v=>()=>b.hot=v;b.e.addEventListener('focus',on(1));b.e.addEventListener('blur',on(0))});
+function rows(t){bars.forEach((b,i)=>{let to=50+30*Math.sin(i/(bars.length-1)*Math.PI*2+t*.55);if(b.hot)to=0;else if(px!==null){const r=b.e.getBoundingClientRect(),d=(py-(r.top+r.height/2))/r.height,k=Math.exp(-d*d*.9);to+=(px-to)*k}b.x+=(to-b.x)*(calm?1:.14);b.e.style.setProperty('--x',b.x.toFixed(2)+'%')})}
+/* flip to the other side */
+let flip=0;const W=1680,H=945,SX=.5,SY=.2435,SR=.0732;
+function cover(){const r=$('scene').getBoundingClientRect(),s=Math.max(r.width/W,r.height/H);return{r,s,ox:(r.width-W*s)*.5,oy:(r.height-H*s)*.4}}
+function place(){const{s,ox,oy}=cover(),b=$('sun').style;b.left=ox+SX*W*s+'px';b.top=oy+SY*H*s+'px';b.width=b.height=2*SR*W*s+'px'}
+function turn(){const c=$('sun').getBoundingClientRect();root.style.setProperty('--ex',c.left+c.width/2+'px');root.style.setProperty('--ey',c.top+c.height/2+'px');root.style.setProperty('--r0',c.width/2+'px');
+  const go=()=>{flip^=1;root.classList.toggle('flip',!!flip);$('sun').setAttribute('aria-pressed',!!flip);$('hint').textContent=flip?'Touch it to come back':'Touch the eclipse';draw&&draw()};
+  document.startViewTransition&&!calm?document.startViewTransition(go):go();pulse=now()}
+$('sun').addEventListener('click',turn);
+/* the scene: water that moves, rings where you touch it, and a lens onto the other side */
+const now=()=>performance.now()/1000;let pulse=-9,lens={x:-2,y:-2,r:0,to:0},rings=[],draw=null,shown=true;const cv=$('gl'),g=cv.getContext('webgl',{alpha:false,preserveDrawingBuffer:true});
+const fs=`precision highp float;uniform sampler2D T;uniform vec2 R,O;uniform float S,t,F,P;uniform vec3 L;uniform vec4 Q[6];
+void main(){vec2 p=vec2(gl_FragCoord.x,R.y-gl_FragCoord.y),q=(p-O)/S;vec2 u=q/vec2(1680.,945.);float w=smoothstep(.70,.80,u.y);
+vec2 d=vec2(sin(u.y*150.-t*1.5+sin(u.x*23.+t*.6)*1.4)*.0016,sin(u.x*36.+u.y*85.+t*1.1)*.0010)*w*(.4+u.y);float gl=0.;
+for(int i=0;i<6;i++){vec4 k=Q[i];float a=t-k.z;if(a<0.||a>3.2||k.w<.5)continue;vec2 e=(u-k.xy)*vec2(1.78,1.78*mix(.9,2.4,w));float l=length(e),z=(l-a*.17)*46.,m=exp(-z*z*.045)*exp(-a*1.25);d+=e/(l+.001)*sin(z)*m*.013;gl+=sin(z)*m*.22;}
+vec2 s=(u-vec2(.5,.2435))*vec2(1.7778,1.);float sr=length(s),pa=t-P,far=smoothstep(.132,.20,sr);
+float c=texture2D(T,clamp(u+d*far,.001,.999)).r+gl*(.35+w)*far;if(pa>0.&&pa<2.6){float z=(sr-.130-pa*.42)*26.;c+=exp(-z*z)*.55*exp(-pa*1.5)*step(.131,sr);}
+float inv=F,edge=0.;if(L.z>1.){float l=length(p-L.xy)+sin(atan(p.y-L.y,p.x-L.x)*5.+t*2.)*L.z*.025;float m=1.-smoothstep(L.z-1.5,L.z+1.5,l);inv=abs(F-m);edge=exp(-pow((l-L.z)/2.5,2.));}
+c=clamp(c,0.,1.);c=mix(c,1.-c,inv);c=mix(c,1.-F,edge*.9);
+float b=smoothstep(.76,1.,p.y/R.y);c=mix(c,F,b*b*(3.-2.*b));gl_FragColor=vec4(vec3(c),1.);}`;
+if(g){const sh=(ty,s)=>{const o=g.createShader(ty);g.shaderSource(o,s);g.compileShader(o);if(!g.getShaderParameter(o,g.COMPILE_STATUS))console.error(g.getShaderInfoLog(o));return o},pr=g.createProgram();
+  g.attachShader(pr,sh(g.VERTEX_SHADER,'attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}'));g.attachShader(pr,sh(g.FRAGMENT_SHADER,fs));g.linkProgram(pr);
+  if(g.getProgramParameter(pr,g.LINK_STATUS)){g.useProgram(pr);g.bindBuffer(g.ARRAY_BUFFER,g.createBuffer());g.bufferData(g.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),g.STATIC_DRAW);g.enableVertexAttribArray(0);g.bindAttribLocation(pr,0,'a');const al=g.getAttribLocation(pr,'a');g.enableVertexAttribArray(al);g.vertexAttribPointer(al,2,g.FLOAT,false,0,0);const U=n=>g.getUniformLocation(pr,n),im=$('pic');
+    const ready=()=>{g.bindTexture(g.TEXTURE_2D,g.createTexture());g.texImage2D(g.TEXTURE_2D,0,g.RGB,g.RGB,g.UNSIGNED_BYTE,im);for(const k of[g.TEXTURE_WRAP_S,g.TEXTURE_WRAP_T])g.texParameteri(g.TEXTURE_2D,k,g.CLAMP_TO_EDGE);g.texParameteri(g.TEXTURE_2D,g.TEXTURE_MIN_FILTER,g.LINEAR);
+      draw=()=>{const k=Math.min(devicePixelRatio||1,2),c=cover(),w=Math.round(c.r.width*k),h=Math.round(c.r.height*k);if(cv.width!==w||cv.height!==h){cv.width=w;cv.height=h}g.viewport(0,0,w,h);g.uniform2f(U('R'),w,h);g.uniform2f(U('O'),c.ox*k,c.oy*k);g.uniform1f(U('S'),c.s*k);g.uniform1f(U('t'),now()%3600);g.uniform1f(U('F'),flip);g.uniform1f(U('P'),pulse);g.uniform3f(U('L'),lens.x*k,lens.y*k,lens.r*k);const a=new Float32Array(24);rings.slice(-6).forEach((r,i)=>a.set([r.x,r.y,r.t,1],i*4));g.uniform4fv(U('Q'),a);g.drawArrays(g.TRIANGLES,0,3)};
+      draw();$('scene').classList.add('gl')};
+    im.complete&&im.naturalWidth?ready():im.addEventListener('load',ready,{once:true});cv.addEventListener('webglcontextlost',()=>{draw=null;$('scene').classList.remove('gl')})}}
+const sc=$('scene');let last=0;
+const at=(e,hard)=>{const{r,s,ox,oy}=cover(),x=e.clientX-r.left,y=e.clientY-r.top;lens.x=x;lens.y=y;lens.to=Math.min(r.width,r.height)*(e.pointerType==='mouse'?.15:.19);if(hard||now()-last>.32){last=now();rings.push({x:(x-ox)/(W*s),y:(y-oy)/(H*s),t:now()%3600});rings=rings.slice(-6)}};
+sc.addEventListener('pointermove',e=>at(e));sc.addEventListener('pointerdown',e=>at(e,1));for(const n of['pointerleave','pointerup','pointercancel'])sc.addEventListener(n,e=>{if(n==='pointerup'&&e.pointerType==='mouse')return;lens.to=0});
+const vis=new IntersectionObserver(a=>shown=a[0].isIntersecting);vis.observe(sc);const fit=new ResizeObserver(()=>{place();draw&&draw()});fit.observe(sc);place();
+let beat=now()+1.2;
+function tick(){const t=now();lens.r+=(lens.to-lens.r)*.16;if(t>beat){beat=t+7;pulse=t%3600}if(shown&&draw)draw();rows(t);requestAnimationFrame(tick)}
+if(calm){rows(0);const re=()=>{lens.r=lens.to;draw&&draw();rows(0);requestAnimationFrame(re)};re()}else tick();
+}</script></body></html>

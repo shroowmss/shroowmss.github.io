@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Paid*</title>
+<meta name="description" content="Music and links from Paid*. BlackWhite Lifestyle.">
+<meta property="og:type" content="website"><meta property="og:title" content="Paid*"><meta property="og:description" content="Music and links. BlackWhite Lifestyle."><meta property="og:url" content="https://shroowmss.github.io/paid/"><meta property="og:image" content="https://shroowmss.github.io/paid/preview.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
+<meta name="claude:search" content="A link page for the artist Paid* of the BlackWhite Lifestyle collective. A giant asterisk made of nested black and white asterisks turns slowly, twists into a spiral when you spin it with a finger, and flips the whole page between black and white when touched. His music and social links are listed as footnotes, each with one more asterisk. Also known as a link in bio or link tree.">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Prompt:wght@500;900&display=swap">
+<style>
+:root{--k:#fff;--w:#000;--dim:#555}
+:root.flip{--k:#000;--w:#fff;--dim:#a6a6a6}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--k);color:var(--w);color-scheme:only light;font:500 16px/1.5 Prompt,"Arial Black",Arial,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+:focus-visible{outline:3px solid #888;outline-offset:3px}
+::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}
+::view-transition-new(root){animation:star 1.15s cubic-bezier(.65,0,.25,1) both}
+@keyframes star{from{clip-path:var(--s0)}to{clip-path:var(--s1)}}
+#star{display:block;position:relative;width:100%;height:clamp(360px,112vw,66vh);height:clamp(360px,112vw,66svh);overflow:hidden;touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:grab}
+#star:active{cursor:grabbing}#star:focus-visible{outline-offset:-8px}
+canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+main{max-width:980px;margin:0 auto}
+h1{margin:0;padding:18px max(16px,4vw) 0;font-weight:900;font-size:clamp(92px,33vw,260px);line-height:.86;letter-spacing:-.045em;text-transform:uppercase;white-space:nowrap;display:flex}
+h1 svg{width:.52em;height:.52em;margin:.06em 0 0 .07em;fill:var(--w);flex:none}
+#hint{margin:0;padding:10px max(16px,4vw) 26px;color:var(--dim)}
+.row{display:grid;grid-template-columns:clamp(86px,25vw,150px) 1fr auto;align-items:center;width:100%;min-height:82px;padding:10px max(16px,4vw);border-top:2px solid var(--w);color:var(--w);background:var(--k);text-decoration:none;text-align:start}
+.row b{font-weight:900;font-size:clamp(23px,6.6vw,42px);line-height:1;letter-spacing:-.02em;text-transform:uppercase}
+.row span{font-size:15px;text-align:end}
+.notes{display:flex;gap:2px;padding-right:10px}
+@media (max-width:560px){.row{grid-template-columns:104px 1fr}.row span{grid-column:2;text-align:start;margin-top:3px;font-size:14px;line-height:1.3}.row{align-content:center;min-height:86px}}
+.notes svg{width:clamp(14px,3.9vw,24px);height:clamp(14px,3.9vw,24px);fill:currentColor;transition:transform .6s cubic-bezier(.3,1.3,.5,1)}
+.row:hover,.row:active{background:var(--w);color:var(--k)}.row:hover svg,.row:active svg{transform:rotate(180deg)}
+.row:focus-visible{outline-offset:-8px}
+#links{border-bottom:2px solid var(--w)}
+footer{padding:34px 16px 46px;text-align:center;font-size:15px;color:var(--dim)}footer svg{height:46px;width:auto;fill:var(--w);display:block;margin:0 auto 12px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after,::view-transition-new(root){animation:none!important;transition:none!important}}
+</style></head><body>
+<button id="star" aria-label="Flip black and white" aria-pressed="false"><canvas id="cv" aria-hidden="true"></canvas></button>
+<main><h1 id="name" aria-label="Paid*"><span aria-hidden="true">Paid</span><svg id="mark" viewBox="-1 -1 2 2" aria-hidden="true"></svg></h1>
+<p id="hint">Spin it or touch it</p>
+<nav id="links" aria-label="Links"></nav></main>
+<footer><svg id="logo" viewBox="186 434 969 415" role="img" aria-label="BW, BlackWhite Lifestyle"></svg>BlackWhite Lifestyle</footer>
+<script src="crew.js"></script>
+<script>{
+/* ---------- LINKS: each one gets one more asterisk, like footnotes ---------- */
+const LINKS=[
+  ['SoundCloud','Listen','https://soundcloud.com/creedboypaid'],
+  ['Apple Music','Listen','https://music.apple.com/us/artist/paid/6795657248'],
+  ['YouTube','Watch','https://www.youtube.com/@paidhavinn'],
+  ['Instagram','@creedboypaid','https://www.instagram.com/creedboypaid/']
+];
+const $=i=>document.getElementById(i),root=document.documentElement,calm=matchMedia('(prefers-reduced-motion:reduce)').matches,now=()=>performance.now()/1000,TAU=Math.PI*2;
+const LOGO={"box": "M186 434H666V849H186ZM243 479L478 479L486 479L494 480L501 480L508 481L515 482L522 484L529 486L536 487L542 490L548 492L554 495L559 497L564 500L569 504L574 507L578 510L582 514L586 518L590 522L593 526L595 530L598 535L600 539L601 544L602 548L603 553L603 558L603 562L603 567L602 571L602 575L601 579L600 583L599 586L598 590L596 593L595 596L593 599L591 602L589 605L587 608L584 610L582 613L579 615L577 617L574 619L571 621L568 623L565 625L561 627L558 628L554 629L550 631L546 632L551 634L555 635L559 637L563 639L567 641L571 643L575 645L578 648L582 650L585 653L588 656L591 659L593 662L596 665L598 668L600 671L602 675L604 678L606 682L607 686L608 690L609 694L610 698L611 702L612 706L612 711L612 716L612 721L611 727L610 732L609 737L607 742L604 747L602 752L599 757L596 761L592 766L588 770L584 774L579 778L574 781L569 785L564 788L558 791L552 793L546 796L540 798L533 800L526 802L519 803L512 804L505 805L498 805L490 806L243 806ZM364 555L454 555L456 555L457 555L459 555L460 556L462 556L463 557L464 557L465 558L467 558L468 559L469 560L470 561L471 562L472 563L473 564L474 565L475 566L476 567L476 569L477 570L477 571L478 572L478 574L479 575L479 577L479 578L479 580L479 581L479 583L479 584L478 586L478 587L477 588L477 590L476 591L476 592L475 593L474 595L473 596L472 597L471 598L470 599L469 600L468 600L467 601L465 602L464 602L463 603L462 603L460 604L459 604L457 604L456 604L454 604L364 604ZM364 674L462 674L464 674L465 674L467 674L468 675L470 675L471 676L473 676L474 677L475 678L476 678L478 679L479 680L480 681L481 682L482 683L483 684L484 686L484 687L485 688L486 689L486 691L487 692L487 694L488 695L488 697L488 698L488 700L488 701L488 703L488 704L487 706L487 707L486 709L486 710L485 711L484 713L484 714L483 715L482 716L481 717L480 718L479 719L478 720L476 721L475 722L474 723L473 723L471 724L470 724L468 725L467 725L465 725L464 725L462 726L364 726Z", "w": "M690 488L804 488L837 634L877 488L968 488L1007 634L1036 488L1155 488L1078 808L963 808L923 671L880 808L764 808Z"};$('logo').innerHTML=`<path fill-rule="evenodd" d="${LOGO.box}"/><path d="${LOGO.w}"/>`;
+/* the asterisk: six blunt arms, as a unit shape */
+const P=[];for(let i=0;i<6;i++){const a=i/6*TAU-Math.PI/2,h=.235;P.push([Math.cos(a-h)*1,Math.sin(a-h)*1],[Math.cos(a+h)*1,Math.sin(a+h)*1]);const n=a+Math.PI/6;P.push([Math.cos(n)*.33,Math.sin(n)*.33])}
+const D='M'+P.map(p=>p.map(v=>v.toFixed(3)).join(' ')).join('L')+'Z',SHAPE=new Path2D(D),mark=`<svg viewBox="-1 -1 2 2" aria-hidden="true"><path d="${D}"/></svg>`;$('mark').innerHTML=`<path d="${D}"/>`;
+const nav=$('links'),row=(tag,i,t,s)=>{const e=document.createElement(tag),m=document.createElement('i'),b=document.createElement('b'),p=document.createElement('span');e.className='row';m.className='notes';m.innerHTML=mark.repeat(i+1);b.textContent=t;p.textContent=s;e.append(m,b,p);nav.append(e);return e};
+LINKS.forEach(([t,s,u],i)=>{const a=row('a',i,t,s);a.href=u;a.target='_blank';a.rel='noopener'});
+const cb=row('button',LINKS.length,'BlackWhite','The collective');cb.lastChild.dataset.say=1;window.BW&&BW.open(cb,nav,'Paid*');
+/* nested asterisks, black inside white inside black. You turn the middle one and every layer outside it follows a beat later. */
+const el=$('star'),cv=$('cv'),c=cv.getContext('2d'),IDLE=.22,MAX=3;let W=0,H=0,K=1,R=[],A=[],v=IDLE,flip=0,held=null,shown=true,pulse=0;
+function size(){const r=el.getBoundingClientRect();W=r.width;H=r.height;K=Math.min(devicePixelRatio||1,2);cv.width=W*K;cv.height=H*K;const big=Math.hypot(W,H)*1.6;R=[];let q=Math.min(W,H)*.2;while(q<big){R.push(q);q*=1.25}const o=A[A.length-1]||0;while(A.length<R.length)A.push(o-A.length*.035);A.length=R.length}
+function draw(){const k=flip?'#000':'#fff',w=flip?'#fff':'#000',n=R.length;c.setTransform(K,0,0,K,0,0);c.fillStyle=k;c.fillRect(0,0,W,H);for(let i=n-1;i>=0;i--){const s=R[i]*(1+pulse*.22*Math.sin(i*.9-pulse*9)),x=Math.cos(A[i])*s*K,y=Math.sin(A[i])*s*K;c.setTransform(x,y,-y,x,W/2*K,H/2*K);c.fillStyle=i%2?k:w;c.fill(SHAPE)}$('mark').style.transform=`rotate(${A[0]}rad)`}
+function step(dt){if(!held)v+=(IDLE*(v<0?-1:1)-v)*(1-Math.exp(-dt*.75));A[0]+=v*dt;const f=1-Math.exp(-dt*7);for(let i=1;i<A.length;i++)A[i]+=(A[i-1]-A[i])*f;pulse*=Math.exp(-dt*2.6);if(pulse<.002)pulse=0}
+const ang=e=>{const r=el.getBoundingClientRect();return Math.atan2(e.clientY-r.top-H/2,e.clientX-r.left-W/2)};
+el.addEventListener('pointerdown',e=>{held={a:ang(e),t:now(),x:e.clientX,y:e.clientY,far:0}});
+addEventListener('pointermove',e=>{if(!held)return;const a=ang(e),t=now();let d=a-held.a;d-=Math.round(d/TAU)*TAU;held.far=Math.max(held.far,Math.hypot(e.clientX-held.x,e.clientY-held.y));const dt=Math.max(.008,t-held.t);v+=(Math.max(-MAX,Math.min(MAX,d/dt))-v)*.4;held.a=a;held.t=t});
+let moved=false;const drop=()=>{if(!held)return;moved=held.far>9;held=null};addEventListener('pointerup',drop);addEventListener('pointercancel',drop);
+el.addEventListener('click',e=>{if(moved&&e.detail){moved=false;return}moved=false;
+  const r=el.getBoundingClientRect(),X=r.left+W/2,Y=r.top+H/2,poly=(s,a)=>'polygon('+P.map(([x,y])=>`${(X+(x*Math.cos(a)-y*Math.sin(a))*s).toFixed(1)}px ${(Y+(x*Math.sin(a)+y*Math.cos(a))*s).toFixed(1)}px`).join(',')+')';
+  root.style.setProperty('--s0',poly(R[0],A[0]));root.style.setProperty('--s1',poly(Math.hypot(innerWidth,innerHeight)*4.2,A[0]+1.3));
+  const go=()=>{flip^=1;root.classList.toggle('flip',!!flip);el.setAttribute('aria-pressed',!!flip);document.querySelector('meta[name=theme-color]').content=flip?'#000000':'#ffffff';draw()};
+  if(!calm){v=(v<0?-1:1)*2.4;pulse=1}document.startViewTransition&&!calm?document.startViewTransition(go):go()});
+size();for(let i=0;i<200;i++)step(1/60);draw();new IntersectionObserver(a=>shown=a[0].isIntersecting).observe(el);new ResizeObserver(()=>{size();draw()}).observe(el);
+let pt=now();const tick=()=>{const t=now(),dt=Math.min(.034,t-pt);pt=t;if(shown){step(dt);draw()}requestAnimationFrame(tick)};if(!calm)tick();
+}</script></body></html>

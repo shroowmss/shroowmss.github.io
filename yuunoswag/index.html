@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Yuunoswag</title>
+<meta name="description" content="Music and links from Yuunoswag. BlackWhite Lifestyle.">
+<meta property="og:type" content="website"><meta property="og:title" content="Yuunoswag"><meta property="og:description" content="Music and links. BlackWhite Lifestyle."><meta property="og:url" content="https://shroowmss.github.io/yuunoswag/"><meta property="og:image" content="https://shroowmss.github.io/yuunoswag/preview.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
+<meta name="claude:search" content="A link page for the artist Yuunoswag of the BlackWhite Lifestyle collective. A colony of bats flies around a full moon and his giant name, turning black to white and white to black wherever they pass. Visitors lead the bats with a finger, touch the moon to flip the page, and open music and social links on layers shaped like bat wings. Also known as a link in bio or link tree.">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#000000">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Prompt:wght@500;900&display=swap">
+<style>
+:root{--k:#000;--w:#fff;--dim:#a6a6a6}
+:root.flip{--k:#fff;--w:#000;--dim:#555}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--k);color:var(--w);color-scheme:only light;font:500 16px/1.5 Prompt,"Arial Black",Arial,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+:focus-visible{outline:3px solid #888;outline-offset:3px}
+::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}
+::view-transition-new(root){animation:open 1.1s cubic-bezier(.6,0,.15,1) both}
+@keyframes open{from{clip-path:circle(var(--r0) at var(--ex) var(--ey))}to{clip-path:circle(150vmax at var(--ex) var(--ey))}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after,::view-transition-new(root){animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.sky{position:relative;height:clamp(420px,132vw,82vh);height:clamp(420px,132vw,82svh);touch-action:pan-y;user-select:none;-webkit-user-select:none;overflow:hidden}
+canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+h1{position:absolute;left:0;right:0;bottom:34px;margin:0;text-align:center;font-weight:900;font-size:clamp(40px,14.2vw,150px);line-height:1;letter-spacing:-.03em;text-transform:uppercase}
+.on h1{color:transparent}
+#moon{position:absolute;border-radius:50%;transform:translate(-50%,-50%);z-index:2}
+#hint{position:absolute;left:0;right:0;bottom:4px;margin:0;text-align:center;color:var(--dim);z-index:1}
+</style>
+<header class="sky" id="sky"><canvas id="cv" aria-hidden="true"></canvas><h1 id="name">Yuunoswag</h1><button id="moon" aria-label="Flip night and day" aria-pressed="false"></button><p id="hint">Touch the moon</p></header>
+<style>
+nav{max-width:980px;margin:22px auto 0;position:relative}
+.wing{position:relative;display:flex;align-items:center;justify-content:space-between;width:100%;min-height:clamp(112px,29vw,152px);padding:26px max(18px,4vw) 34px;margin-top:-28px;text-decoration:none;text-align:start;background:var(--w);color:var(--k);--e:28px;
+-webkit-mask:linear-gradient(#000 0 0) top/100% calc(100% - var(--e) + 1px) no-repeat,radial-gradient(ellipse 50% 100% at 50% 100%,#0000 98%,#000 100%) bottom left/25% var(--e) repeat-x;mask:linear-gradient(#000 0 0) top/100% calc(100% - var(--e) + 1px) no-repeat,radial-gradient(ellipse 50% 100% at 50% 100%,#0000 98%,#000 100%) bottom left/25% var(--e) repeat-x;transition:padding .35s cubic-bezier(.3,1.4,.5,1)}
+.wing:first-child{margin-top:0;padding-top:22px}
+.wing:nth-of-type(even),.wing.b{background:var(--k);color:var(--w)}.wing.a{background:var(--w);color:var(--k)}
+.wing b{font-weight:900;font-size:clamp(27px,8vw,52px);line-height:1;letter-spacing:-.025em;text-transform:uppercase}
+.wing span{font-size:15px;text-align:end}
+.wing:hover,.wing:active{padding-bottom:54px}
+.wing:focus-visible{outline-offset:-10px}
+.crew{position:relative;z-index:0;margin-top:-28px}.crew .mem:first-child{padding-top:50px}
+footer{padding:34px 16px 46px;text-align:center;font-size:15px;color:var(--dim)}footer svg{height:46px;width:auto;fill:var(--w);display:block;margin:0 auto 12px}
+</style>
+<nav id="links" aria-label="Links"></nav>
+<footer><svg id="logo" viewBox="186 434 969 415" role="img" aria-label="BW, BlackWhite Lifestyle"></svg>BlackWhite Lifestyle</footer>
+<script src="crew.js"></script>
+<script>{
+/* ---------- LINKS ---------- */
+const LINKS=[
+  ['SoundCloud','Listen','https://soundcloud.com/yudontknowswag'],
+  ['Apple Music','Listen','https://music.apple.com/us/artist/yuunoswag/6832749358'],
+  ['Instagram','@yuunoswag','https://www.instagram.com/yuunoswag/']
+];
+const $=i=>document.getElementById(i),root=document.documentElement,calm=matchMedia('(prefers-reduced-motion:reduce)').matches,now=()=>performance.now()/1000;
+const LOGO={"box": "M186 434H666V849H186ZM243 479L478 479L486 479L494 480L501 480L508 481L515 482L522 484L529 486L536 487L542 490L548 492L554 495L559 497L564 500L569 504L574 507L578 510L582 514L586 518L590 522L593 526L595 530L598 535L600 539L601 544L602 548L603 553L603 558L603 562L603 567L602 571L602 575L601 579L600 583L599 586L598 590L596 593L595 596L593 599L591 602L589 605L587 608L584 610L582 613L579 615L577 617L574 619L571 621L568 623L565 625L561 627L558 628L554 629L550 631L546 632L551 634L555 635L559 637L563 639L567 641L571 643L575 645L578 648L582 650L585 653L588 656L591 659L593 662L596 665L598 668L600 671L602 675L604 678L606 682L607 686L608 690L609 694L610 698L611 702L612 706L612 711L612 716L612 721L611 727L610 732L609 737L607 742L604 747L602 752L599 757L596 761L592 766L588 770L584 774L579 778L574 781L569 785L564 788L558 791L552 793L546 796L540 798L533 800L526 802L519 803L512 804L505 805L498 805L490 806L243 806ZM364 555L454 555L456 555L457 555L459 555L460 556L462 556L463 557L464 557L465 558L467 558L468 559L469 560L470 561L471 562L472 563L473 564L474 565L475 566L476 567L476 569L477 570L477 571L478 572L478 574L479 575L479 577L479 578L479 580L479 581L479 583L479 584L478 586L478 587L477 588L477 590L476 591L476 592L475 593L474 595L473 596L472 597L471 598L470 599L469 600L468 600L467 601L465 602L464 602L463 603L462 603L460 604L459 604L457 604L456 604L454 604L364 604ZM364 674L462 674L464 674L465 674L467 674L468 675L470 675L471 676L473 676L474 677L475 678L476 678L478 679L479 680L480 681L481 682L482 683L483 684L484 686L484 687L485 688L486 689L486 691L487 692L487 694L488 695L488 697L488 698L488 700L488 701L488 703L488 704L487 706L487 707L486 709L486 710L485 711L484 713L484 714L483 715L482 716L481 717L480 718L479 719L478 720L476 721L475 722L474 723L473 723L471 724L470 724L468 725L467 725L465 725L464 725L462 726L364 726Z", "w": "M690 488L804 488L837 634L877 488L968 488L1007 634L1036 488L1155 488L1078 808L963 808L923 671L880 808L764 808Z"};$('logo').innerHTML=`<path fill-rule="evenodd" d="${LOGO.box}"/><path d="${LOGO.w}"/>`;
+const nav=$('links'),n=LINKS.length+1;
+const row=(tag,i,t,s)=>{const e=document.createElement(tag),b=document.createElement('b'),p=document.createElement('span');e.className='wing '+(i%2?'b':'a');e.style.zIndex=n-i+1;b.textContent=t;p.textContent=s;e.append(b,p);nav.append(e);return e};
+LINKS.forEach(([t,s,u],i)=>{const a=row('a',i,t,s);a.href=u;a.target='_blank';a.rel='noopener'});
+const cb=row('button',LINKS.length,'BlackWhite','The collective');cb.lastChild.dataset.say=1;window.BW&&BW.open(cb,nav,'Yuunoswag');
+/* the colony: every bat is drawn in "difference", so it turns black to white and white to black */
+const sky=$('sky'),cv=$('cv'),c=cv.getContext('2d');let W=0,H=0,K=1,mx=0,my=0,mr=0,flip=0,scare=0,lead=null,shown=true,font='';
+const bat=f=>{const p=new Path2D(),y=-f*.55;for(const s of[1,-1]){p.moveTo(0,-.10);p.lineTo(s*.07,-.24);p.lineTo(s*.11,-.09);p.quadraticCurveTo(s*.35,-.12+y*.5,s*.52,-.30+y);p.quadraticCurveTo(s*.80,-.20+y,s*1,.16+y*1.1);p.quadraticCurveTo(s*.80,.02+y*.8,s*.66,.20+y*.6);p.quadraticCurveTo(s*.50,.05+y*.4,s*.36,.22+y*.25);p.quadraticCurveTo(s*.20,.08,s*.09,.20);p.lineTo(0,.30);p.closePath()}return p};
+const F=Array.from({length:12},(_,i)=>bat(Math.sin(i/12*Math.PI*2)));
+let B=[];const rnd=(a,b)=>a+Math.random()*(b-a);
+function size(){const r=sky.getBoundingClientRect();W=r.width;H=r.height;K=Math.min(devicePixelRatio||1,2);cv.width=W*K;cv.height=H*K;mr=Math.min(W*.33,H*.29);mx=W/2;my=H*.40;const m=$('moon').style;m.left=mx+'px';m.top=my+'px';m.width=m.height=mr*2+'px';const n=Math.round(Math.min(150,60+W*H/7000));while(B.length<n){const a=rnd(0,6.28),d=rnd(.6,1.7);B.push({x:mx+Math.cos(a)*mr*d,y:my+Math.sin(a)*mr*d,vx:-Math.sin(a)*60,vy:Math.cos(a)*60,z:Math.pow(Math.random(),2.2),p:rnd(0,12),o:rnd(.75,1.55),s:Math.random()<.85?1:-1})}B.length=n;const q=getComputedStyle($('name'));font=`900 ${q.fontSize} ${q.fontFamily}`}
+function step(dt,t){for(const b of B){let dx=b.x-mx,dy=(b.y-my)*1.25,d=Math.hypot(dx,dy)||1,ax=0,ay=0;const R=mr*b.o,sp=(70+b.z*120)*(1+scare*2.2);
+  if(lead){const lx=lead.x-b.x,ly=lead.y-b.y,l=Math.hypot(lx,ly)||1;ax+=lx/l*330-ly/l*150*b.s;ay+=ly/l*330+lx/l*150*b.s;if(l<34){ax-=lx/l*700;ay-=ly/l*700}}
+  else{ax+=(-dy/d*b.s*sp-b.vx)*1.6-dx/d*(d-R)*2.4;ay+=(dx/d*b.s*sp-b.vy)*1.6-dy/d*(d-R)*2.4}
+  if(scare>.02){ax+=dx/d*2600*scare;ay+=dy/d*2600*scare}
+  ax+=Math.sin(t*2.1+b.p*3)*70;ay+=Math.cos(t*2.7+b.p*5)*70;b.vx+=ax*dt;b.vy+=ay*dt;const v=Math.hypot(b.vx,b.vy),mv=sp*1.9;if(v>mv){b.vx*=mv/v;b.vy*=mv/v}b.x+=b.vx*dt;b.y+=b.vy*dt;b.p+=dt*(11+(1-b.z)*9+(b.vy<0?5:-2))}scare*=Math.pow(.12,dt)}
+function draw(){const k=flip?'#fff':'#000';c.setTransform(K,0,0,K,0,0);c.globalCompositeOperation='source-over';c.fillStyle=k;c.fillRect(0,0,W,H);c.globalCompositeOperation='difference';c.fillStyle='#fff';c.beginPath();c.arc(mx,my,mr,0,6.2832);c.fill();
+  c.font=font;c.textAlign='center';c.textBaseline='alphabetic';if('letterSpacing'in c)c.letterSpacing='-.03em';const r=$('name'),q=r.offsetTop+r.offsetHeight*.86;c.fillText('YUUNOSWAG',W/2,q);
+  const u=Math.min(W,700)/390;for(const b of B){const s=(7+b.z*30)*u,a=Math.max(-.6,Math.min(.6,b.vx/260));c.setTransform(K*s*Math.cos(a),K*s*Math.sin(a),-K*s*Math.sin(a),K*s*Math.cos(a),b.x*K,b.y*K);c.fill(F[((Math.floor(b.p)%12)+12)%12])}}
+const at=e=>{const r=sky.getBoundingClientRect();lead={x:e.clientX-r.left,y:e.clientY-r.top}};
+sky.addEventListener('pointermove',e=>{if(e.pointerType==='mouse'||e.buttons)at(e)});sky.addEventListener('pointerdown',e=>{if(e.target.id!=='moon')at(e)});for(const n of['pointerleave','pointerup','pointercancel'])sky.addEventListener(n,e=>{if(n==='pointerup'&&e.pointerType==='mouse')return;lead=null});
+$('moon').addEventListener('click',()=>{const m=$('moon').getBoundingClientRect(),S=root.style;S.setProperty('--ex',m.left+m.width/2+'px');S.setProperty('--ey',m.top+m.height/2+'px');S.setProperty('--r0',m.width/2+'px');scare=1;lead=null;
+  const go=()=>{flip^=1;root.classList.toggle('flip',!!flip);$('moon').setAttribute('aria-pressed',!!flip);$('hint').textContent=flip?'Bring back the night':'Touch the moon';document.querySelector('meta[name=theme-color]').content=flip?'#ffffff':'#000000';draw()};document.startViewTransition&&!calm?document.startViewTransition(go):go()});
+size();for(let i=0;i<240;i++)step(1/60,i/60);draw();sky.classList.add('on');const vis=new IntersectionObserver(a=>shown=a[0].isIntersecting);vis.observe(sky);const fit=new ResizeObserver(()=>{size();draw()});fit.observe(sky);document.fonts&&document.fonts.ready.then(()=>{size();draw()});
+let pt=now();const tick=()=>{const t=now(),dt=Math.min(.034,t-pt);pt=t;if(shown){step(dt,t);draw()}requestAnimationFrame(tick)};if(!calm)tick();
+}</script></body></html>

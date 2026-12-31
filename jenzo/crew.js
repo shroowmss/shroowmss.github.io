@@ -7,7 +7,7 @@ window.BW={
     ['Jenzo','@1jenzo',{Instagram:'https://www.instagram.com/1jenzo',Spotify:'https://open.spotify.com/artist/1qipjFdbRq2508uoTQ3c3M','Apple Music':'https://music.apple.com/us/artist/jenzo/1883570786',SoundCloud:'https://soundcloud.com/jensomnia',YouTube:'https://www.youtube.com/@jenzzooo',X:'https://x.com/jenzzzoo'},'https://shroowmss.github.io/jenzo/'],
     ['Yuunoswag','@yuunoswag',{Instagram:'https://www.instagram.com/yuunoswag/',SoundCloud:'https://soundcloud.com/yudontknowswag','Apple Music':'https://music.apple.com/us/artist/yuunoswag/6832749358'},'https://shroowmss.github.io/yuunoswag/'],
     ['Paid*','@creedboypaid',{Instagram:'https://www.instagram.com/creedboypaid/',SoundCloud:'https://soundcloud.com/creedboypaid',YouTube:'https://www.youtube.com/@paidhavinn','Apple Music':'https://music.apple.com/us/artist/paid/6795657248'},'https://shroowmss.github.io/paid/'],
-    ['Ohms','@fuckyouohms',{Instagram:'https://www.instagram.com/fuckyouohms/',SoundCloud:'https://soundcloud.com/user-6012298'}]
+    ['Ohms','@fuckyouohms',{Instagram:'https://www.instagram.com/fuckyouohms/',SoundCloud:'https://soundcloud.com/user-6012298'},'https://shroowmss.github.io/ohms/']
   ],
   /* bar: the button that opens the panel. parent: where the panel goes. self: whose page this is. */
   open(bar,parent,self){

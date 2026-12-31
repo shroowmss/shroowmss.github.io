@@ -4,6 +4,7 @@
 <meta property="og:type" content="website"><meta property="og:title" content="Jenzo"><meta property="og:description" content="Music and links. BlackWhite Lifestyle.">
 <meta property="og:url" content="https://shroowmss.github.io/jenzo/"><meta property="og:image" content="https://shroowmss.github.io/jenzo/preview.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image"><link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
+<meta name="claude:search" content="A link page for the artist Jenzo of the BlackWhite Lifestyle collective. A black city stands on the ground while a white city hangs from the sky. Visitors touch the sun to turn the whole world upside down and invert the page, then open music and social links from a black and white checkerboard. Also known as a link in bio or link tree.">
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#ffffff">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Prompt:wght@500;900&display=swap">
 <style>
@@ -41,13 +42,15 @@ nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-width:980px;m
 .roll>span+span{align-items:flex-start;transform:rotate(180deg)}
 .tile:hover .roll,.tile:focus-visible .roll,.tile.on .roll{transform:translateY(-50%)}
 .tile:focus-visible{outline-offset:-7px;z-index:2;outline-color:#888}
+.coll{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;width:100%;min-height:clamp(84px,20vw,112px);padding:0 16px;border-top:2px solid var(--w);background:linear-gradient(90deg,var(--w) 50%,var(--k) 50%);text-align:start}
+.coll b{font-weight:900;font-size:clamp(20px,5.6vw,32px);line-height:1;letter-spacing:-.02em;text-transform:uppercase;color:#fff;mix-blend-mode:difference}.coll span{font-size:15px}.coll:focus-visible{outline-offset:-7px;outline-color:#888}
 footer{padding:36px 16px 44px;text-align:center;font-size:15px;color:var(--dim)}
 footer svg{height:46px;width:auto;fill:var(--w);display:block;margin:0 auto 12px;transition:fill .5s .45s}
 footer a{color:var(--w);display:inline-flex;align-items:center;min-height:44px}
 </style>
 <nav id="links" aria-label="Links"></nav>
-<footer><svg id="logo" viewBox="186 434 969 415" role="img" aria-label="BW, BlackWhite Lifestyle"></svg>BlackWhite Lifestyle<br><a href="https://shroowmss.github.io/monii/">Monii Sliimane</a></footer>
-<script src="scene.js"></script>
+<footer><svg id="logo" viewBox="186 434 969 415" role="img" aria-label="BW, BlackWhite Lifestyle"></svg>BlackWhite Lifestyle</footer>
+<script src="scene.js"></script><script src="crew.js"></script>
 <script>{
 /* ---------- LINKS ---------- */
 const LINKS=[
@@ -63,6 +66,7 @@ const LOGO={"box": "M186 434H666V849H186ZM243 479L478 479L486 479L494 480L501 48
 $('pic').src=window.SCENE||'';
 const nav=$('links'),tiles=LINKS.map(([n,u])=>{const a=document.createElement('a'),r=document.createElement('div');a.className='tile';a.href=u;a.target='_blank';a.rel='noopener';a.setAttribute('aria-label',n);r.className='roll';for(let i=0;i<2;i++){const s=document.createElement('span');s.textContent=n;r.append(s)}a.append(r);nav.append(a);
   a.addEventListener('touchstart',()=>a.classList.add('on'),{passive:true});for(const k of['touchend','touchcancel'])a.addEventListener(k,()=>setTimeout(()=>a.classList.remove('on'),350));return a});
+const cb=document.createElement('button'),b1=document.createElement('b'),b2=document.createElement('span');cb.className='coll';b1.textContent='BlackWhite';b2.textContent='The collective';b2.dataset.say=1;cb.append(b1,b2);nav.append(cb);window.BW&&BW.open(cb,nav,'Jenzo');
 const wide=matchMedia('(min-width:760px)'),check=()=>tiles.forEach((t,i)=>{const c=wide.matches?3:2;t.classList.toggle('b',(i%c+Math.floor(i/c))%2===1)});check();wide.addEventListener('change',check);
 /* the scene */
 const W=1680,H=945,SX=.5021,SY=.4588,SR=.0605;let flip=0,turn=0,draw=null,shown=true,last=0,rings=[],lens={x:0,y:0,r:0,to:0};

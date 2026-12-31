@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Jenzo</title>
+<meta name="description" content="Music and links from Jenzo. BlackWhite Lifestyle.">
+<meta property="og:type" content="website"><meta property="og:title" content="Jenzo"><meta property="og:description" content="Music and links. BlackWhite Lifestyle.">
+<meta property="og:url" content="https://shroowmss.github.io/jenzo/"><meta property="og:image" content="https://shroowmss.github.io/jenzo/preview.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Prompt:wght@500;900&display=swap">
+<style>
+:root{--k:#fff;--w:#000;--dim:#555}
+:root.flip{--k:#000;--w:#fff;--dim:#a6a6a6}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--k);color:var(--w);color-scheme:only light;font:500 16px/1.5 Prompt,"Arial Black",Arial,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent;transition:background .5s .45s,color .5s .45s}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+:focus-visible{outline:3px solid var(--w);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.scene{position:relative;height:clamp(320px,108vw,76vh);height:clamp(320px,108vw,76svh);overflow:hidden;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.scene img,.scene canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%;display:block}
+.scene img{transition:transform 1.4s cubic-bezier(.6,0,.15,1),filter .5s .45s}.flip .scene img{transform:rotate(180deg) scale(1.02);filter:invert(1)}
+.scene img,.scene canvas{-webkit-mask:linear-gradient(#000 78%,transparent 99%);mask:linear-gradient(#000 78%,transparent 99%)}
+.scene canvas{opacity:0}.scene.gl canvas{opacity:1}.scene.gl img{visibility:hidden}
+#sun{position:absolute;border-radius:50%;transform:translate(-50%,-50%);z-index:2}
+#sun::after{content:"";position:absolute;inset:-6%;border-radius:50%;border:2px solid #000;opacity:0;animation:call 4s ease-out infinite}.flip #sun::after{border-color:#fff}
+@keyframes call{0%{transform:scale(1);opacity:.9}45%,100%{transform:scale(1.6);opacity:0}}
+.who{position:relative;z-index:3;margin-top:-34px;text-align:center;padding:0 16px}
+h1{margin:0;font-weight:900;font-size:clamp(72px,25.5vw,200px);line-height:.74;letter-spacing:-.012em;text-transform:uppercase}
+.twin{display:block;font-weight:900;font-size:clamp(72px,25.5vw,200px);line-height:.74;letter-spacing:-.012em;text-transform:uppercase;transform:scaleY(-1);margin-top:.035em;height:.40em;overflow:hidden;display:flex;align-items:flex-end;justify-content:center;opacity:.9;-webkit-mask:linear-gradient(transparent 5%,#000);mask:linear-gradient(transparent 5%,#000);color:transparent;-webkit-text-stroke:2px var(--w)}
+.who p{margin:4px 0 0;color:var(--dim)}
+</style>
+<header class="scene" id="scene"><img id="pic" alt="A black city on the ground and a white city hanging upside down from the sky, with a white sun between them"><canvas id="gl" aria-hidden="true"></canvas><button id="sun" aria-label="Turn the world upside down" aria-pressed="false"></button></header>
+<div class="who"><h1>Jenzo</h1><span class="twin" aria-hidden="true">Jenzo</span><p id="hint">Touch the sun</p></div>
+<style>
+nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-width:980px;margin:26px auto 0;border-block:2px solid var(--w)}
+@media(min-width:760px){nav{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.tile{position:relative;height:clamp(122px,33vw,190px);overflow:hidden;text-decoration:none;color:inherit;display:block}
+.roll{position:absolute;inset:0;height:200%;display:grid;grid-template-rows:1fr 1fr;transition:transform .5s cubic-bezier(.6,0,.15,1)}
+.roll>span{display:flex;align-items:flex-end;padding:14px 16px;font-weight:900;font-size:clamp(20px,5.6vw,32px);line-height:1;letter-spacing:-.02em;text-transform:uppercase;background:var(--w);color:var(--k);transition:background .5s .45s,color .5s .45s}
+.roll>span+span{background:var(--k);color:var(--w)}.b .roll>span{background:var(--k);color:var(--w)}.b .roll>span+span{background:var(--w);color:var(--k)}
+.roll>span+span{align-items:flex-start;transform:rotate(180deg)}
+.tile:hover .roll,.tile:focus-visible .roll,.tile.on .roll{transform:translateY(-50%)}
+.tile:focus-visible{outline-offset:-7px;z-index:2;outline-color:#888}
+footer{padding:36px 16px 44px;text-align:center;font-size:15px;color:var(--dim)}
+footer svg{height:46px;width:auto;fill:var(--w);display:block;margin:0 auto 12px;transition:fill .5s .45s}
+footer a{color:var(--w);display:inline-flex;align-items:center;min-height:44px}
+</style>
+<nav id="links" aria-label="Links"></nav>
+<footer><svg id="logo" viewBox="186 434 969 415" role="img" aria-label="BW, BlackWhite Lifestyle"></svg>BlackWhite Lifestyle<br><a href="https://shroowmss.github.io/monii/">Monii Sliimane</a></footer>
+<script src="scene.js"></script>
+<script>{
+/* ---------- LINKS ---------- */
+const LINKS=[
+  ['Spotify','https://open.spotify.com/artist/1qipjFdbRq2508uoTQ3c3M'],
+  ['Apple Music','https://music.apple.com/us/artist/jenzo/1883570786'],
+  ['SoundCloud','https://soundcloud.com/jensomnia'],
+  ['YouTube','https://www.youtube.com/@1jnzo'],
+  ['Instagram','https://www.instagram.com/1jenzo'],
+  ['X','https://x.com/1jnzo']
+];
+const $=i=>document.getElementById(i),root=document.documentElement,calm=matchMedia('(prefers-reduced-motion:reduce)').matches,now=()=>performance.now()/1000;
+const LOGO={"box": "M186 434H666V849H186ZM243 479L478 479L486 479L494 480L501 480L508 481L515 482L522 484L529 486L536 487L542 490L548 492L554 495L559 497L564 500L569 504L574 507L578 510L582 514L586 518L590 522L593 526L595 530L598 535L600 539L601 544L602 548L603 553L603 558L603 562L603 567L602 571L602 575L601 579L600 583L599 586L598 590L596 593L595 596L593 599L591 602L589 605L587 608L584 610L582 613L579 615L577 617L574 619L571 621L568 623L565 625L561 627L558 628L554 629L550 631L546 632L551 634L555 635L559 637L563 639L567 641L571 643L575 645L578 648L582 650L585 653L588 656L591 659L593 662L596 665L598 668L600 671L602 675L604 678L606 682L607 686L608 690L609 694L610 698L611 702L612 706L612 711L612 716L612 721L611 727L610 732L609 737L607 742L604 747L602 752L599 757L596 761L592 766L588 770L584 774L579 778L574 781L569 785L564 788L558 791L552 793L546 796L540 798L533 800L526 802L519 803L512 804L505 805L498 805L490 806L243 806ZM364 555L454 555L456 555L457 555L459 555L460 556L462 556L463 557L464 557L465 558L467 558L468 559L469 560L470 561L471 562L472 563L473 564L474 565L475 566L476 567L476 569L477 570L477 571L478 572L478 574L479 575L479 577L479 578L479 580L479 581L479 583L479 584L478 586L478 587L477 588L477 590L476 591L476 592L475 593L474 595L473 596L472 597L471 598L470 599L469 600L468 600L467 601L465 602L464 602L463 603L462 603L460 604L459 604L457 604L456 604L454 604L364 604ZM364 674L462 674L464 674L465 674L467 674L468 675L470 675L471 676L473 676L474 677L475 678L476 678L478 679L479 680L480 681L481 682L482 683L483 684L484 686L484 687L485 688L486 689L486 691L487 692L487 694L488 695L488 697L488 698L488 700L488 701L488 703L488 704L487 706L487 707L486 709L486 710L485 711L484 713L484 714L483 715L482 716L481 717L480 718L479 719L478 720L476 721L475 722L474 723L473 723L471 724L470 724L468 725L467 725L465 725L464 725L462 726L364 726Z", "w": "M690 488L804 488L837 634L877 488L968 488L1007 634L1036 488L1155 488L1078 808L963 808L923 671L880 808L764 808Z"};$('logo').innerHTML=`<path fill-rule="evenodd" d="${LOGO.box}"/><path d="${LOGO.w}"/>`;
+$('pic').src=window.SCENE||'';
+const nav=$('links'),tiles=LINKS.map(([n,u])=>{const a=document.createElement('a'),r=document.createElement('div');a.className='tile';a.href=u;a.target='_blank';a.rel='noopener';a.setAttribute('aria-label',n);r.className='roll';for(let i=0;i<2;i++){const s=document.createElement('span');s.textContent=n;r.append(s)}a.append(r);nav.append(a);
+  a.addEventListener('touchstart',()=>a.classList.add('on'),{passive:true});for(const k of['touchend','touchcancel'])a.addEventListener(k,()=>setTimeout(()=>a.classList.remove('on'),350));return a});
+const wide=matchMedia('(min-width:760px)'),check=()=>tiles.forEach((t,i)=>{const c=wide.matches?3:2;t.classList.toggle('b',(i%c+Math.floor(i/c))%2===1)});check();wide.addEventListener('change',check);
+/* the scene */
+const W=1680,H=945,SX=.5021,SY=.4588,SR=.0605;let flip=0,turn=0,draw=null,shown=true,last=0,rings=[],lens={x:0,y:0,r:0,to:0};
+const cover=()=>{const r=$('scene').getBoundingClientRect(),s=Math.max(r.width/W,r.height/H);return{r,s,ox:(r.width-W*s)/2,oy:(r.height-H*s)/2}};
+const place=()=>{const{s,ox,oy}=cover(),b=$('sun').style;b.left=ox+SX*W*s+'px';b.top=oy+SY*H*s+'px';b.width=b.height=Math.max(56,2*SR*W*s)+'px'};
+$('sun').addEventListener('click',()=>{flip^=1;root.classList.toggle('flip',!!flip);$('sun').setAttribute('aria-pressed',!!flip);$('hint').textContent=flip?'Turn it back':'Touch the sun';lens.to=0;document.querySelector('meta[name=theme-color]').content=flip?'#000000':'#ffffff'});
+const cv=$('gl'),g=cv.getContext('webgl',{alpha:false});
+const fs=`precision highp float;uniform sampler2D T;uniform vec2 R,O;uniform float S,t,A;uniform vec3 L;uniform vec4 Q[6];
+const vec2 C=vec2(.5021,.4588),K=vec2(1.7778,1.);
+float world(vec2 u,float a){float z=1.-.34*sin(clamp(a,0.,3.14159));vec2 e=(u-C)*K*z;float c=cos(a),s=sin(a);u=C+vec2(c*e.x-s*e.y,s*e.x+c*e.y)/K;u=1.-abs(mod(u,2.)-1.);float v=texture2D(T,clamp(u,.001,.999)).r;return mix(v,1.-v,smoothstep(1.2,1.95,a));}
+void main(){vec2 p=vec2(gl_FragCoord.x,R.y-gl_FragCoord.y),u=(p-O)/S/vec2(1680.,945.),d=vec2(0.);
+for(int i=0;i<6;i++){vec4 k=Q[i];float a=t-k.z;if(a<0.||a>2.6||k.w<.5)continue;vec2 e=(u-k.xy)*K;float l=length(e),z=(l-a*.30)*30.;d+=e/(l+.001)*sin(z)*exp(-z*z*.05)*exp(-a*1.5)*.012;}
+u+=d;float c=world(u,A),f=smoothstep(1.2,1.95,A);
+if(L.z>1.){vec2 q=p-L.xy;float l=length(q)+sin(atan(q.y,q.x)*4.+t*1.7)*L.z*.02,m=1.-smoothstep(L.z-1.5,L.z+1.5,l);if(m>0.){vec2 v=(L.xy+q*.82-O)/S/vec2(1680.,945.);c=mix(c,world(v,3.14159-A),m);}c=mix(c,f,exp(-pow((l-L.z)/2.5,2.))*.95);}
+gl_FragColor=vec4(vec3(c),1.);}`;
+if(g){const sh=(y,s)=>{const o=g.createShader(y);g.shaderSource(o,s);g.compileShader(o);if(!g.getShaderParameter(o,g.COMPILE_STATUS))console.error(g.getShaderInfoLog(o));return o},pr=g.createProgram();g.attachShader(pr,sh(g.VERTEX_SHADER,'attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}'));g.attachShader(pr,sh(g.FRAGMENT_SHADER,fs));g.linkProgram(pr);
+  if(g.getProgramParameter(pr,g.LINK_STATUS)){g.useProgram(pr);g.bindBuffer(g.ARRAY_BUFFER,g.createBuffer());g.bufferData(g.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),g.STATIC_DRAW);const al=g.getAttribLocation(pr,'a');g.enableVertexAttribArray(al);g.vertexAttribPointer(al,2,g.FLOAT,false,0,0);const U=Object.fromEntries(['R','O','S','t','A','L','Q'].map(n=>[n,g.getUniformLocation(pr,n)])),im=$('pic');
+    const ready=()=>{g.bindTexture(g.TEXTURE_2D,g.createTexture());g.texImage2D(g.TEXTURE_2D,0,g.RGB,g.RGB,g.UNSIGNED_BYTE,im);for(const k of[g.TEXTURE_WRAP_S,g.TEXTURE_WRAP_T])g.texParameteri(g.TEXTURE_2D,k,g.CLAMP_TO_EDGE);g.texParameteri(g.TEXTURE_2D,g.TEXTURE_MIN_FILTER,g.LINEAR);
+      draw=()=>{const k=Math.min(devicePixelRatio||1,2),c=cover(),w=Math.round(c.r.width*k),h=Math.round(c.r.height*k);if(cv.width!==w||cv.height!==h){cv.width=w;cv.height=h}g.viewport(0,0,w,h);g.uniform2f(U.R,w,h);g.uniform2f(U.O,c.ox*k,c.oy*k);g.uniform1f(U.S,c.s*k);g.uniform1f(U.t,now()%3600);const e=turn<.5?4*turn*turn*turn:1-Math.pow(2-2*turn,3)/2;g.uniform1f(U.A,e*Math.PI);g.uniform3f(U.L,lens.x*k,lens.y*k,lens.r*k);const a=new Float32Array(24);rings.forEach((r,i)=>a.set([r.x,r.y,r.t,1],i*4));g.uniform4fv(U.Q,a);g.drawArrays(g.TRIANGLES,0,3)};
+      draw();$('scene').classList.add('gl')};im.complete&&im.naturalWidth?ready():im.addEventListener('load',ready,{once:true});cv.addEventListener('webglcontextlost',()=>{draw=null;$('scene').classList.remove('gl')})}}
+const sc=$('scene'),at=(e,hard)=>{const{r,s,ox,oy}=cover(),x=e.clientX-r.left,y=e.clientY-r.top;lens.x=x;lens.y=y;lens.to=Math.min(r.width,r.height)*(e.pointerType==='mouse'?.17:.21);if(hard||now()-last>.4){last=now();rings.push({x:(x-ox)/(W*s),y:(y-oy)/(H*s),t:now()%3600});rings=rings.slice(-6)}};
+sc.addEventListener('pointermove',e=>{if(e.target.id!=='sun')at(e);else lens.to=0});sc.addEventListener('pointerdown',e=>{if(e.target.id!=='sun')at(e,1)});for(const n of['pointerleave','pointerup','pointercancel'])sc.addEventListener(n,e=>{if(n==='pointerup'&&e.pointerType==='mouse')return;lens.to=0});
+const vis=new IntersectionObserver(a=>shown=a[0].isIntersecting);vis.observe(sc);const fit=new ResizeObserver(()=>{place();draw&&draw()});fit.observe(sc);place();let pt=now();
+const tick=()=>{const t=now(),dt=Math.min(.05,t-pt);pt=t;turn=calm?flip:Math.max(0,Math.min(1,turn+(flip?1:-1)*dt/1.4));lens.r+=(lens.to-lens.r)*(calm?1:.16);if(shown&&draw)draw();requestAnimationFrame(tick)};tick();
+}</script></body></html>
